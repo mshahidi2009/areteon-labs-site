@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Projects — Areteon Labs</title>
+  <script>document.documentElement.dataset.bg = localStorage.getItem("ar-bg") || "alabaster";</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="styles.css" />
+  <script src="motifs.js"></script>
+</head>
+<body data-page="projects">
+<main>
+
+  <section class="hero small diaper">
+    <div class="wrap">
+      <div class="frame" data-corners>
+        <div class="rosette-clip"><div class="rosette-mark" data-motif="rosette"></div></div>
+        <span class="label">Selected work</span>
+        <h1>Projects</h1>
+        <p class="lead">A small set of productivity tools. Each covers one part of the same job: knowing where you're headed, deciding well, and working at your best.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <div class="filters" data-filter-group="#projectList">
+        <span class="label">Filter</span>
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="strategy">Strategy</button>
+        <button class="chip" data-filter="metacognition">Metacognition</button>
+        <button class="chip" data-filter="self">Self-knowledge</button>
+        <button class="chip" data-filter="performance">Performance</button>
+      </div>
+
+      <div class="showcase" id="projectList">
+        <article class="chamfer" id="strategy-atlas" data-tags="strategy,metacognition"><div class="inner">
+          <div class="crest" data-motif="cresting"></div>
+          <div class="body">
+            <div class="emblem" data-motif="globe"></div>
+            <div class="meta-row">Strategy · 2026 <span class="badge">Private beta</span></div>
+            <h3>Strategy Atlas</h3>
+            <p>Our flagship. Describe a high-stakes scenario and Strategy Atlas recommends three thinking lenses, runs the analysis, and helps you go deeper. When you're ready, it turns everything into a client-ready report.</p>
+            <div class="tile-list"><ul class="qf-list">
+              <li>24 thinking lenses, in Work and Explore modes</li>
+              <li>Insight maps, empathy maps, pressure tests and scenario models</li>
+              <li>Compare modes with a weighted decision matrix</li>
+              <li>Report builder: decision report, strategy, executive brief and more</li>
+              <li>Projects and sessions to keep each initiative together</li>
+            </ul></div>
+          </div>
+        </div></article>
+
+        <article class="chamfer" id="thinking-profile" data-tags="metacognition"><div class="inner">
+          <div class="crest" data-motif="cresting"></div>
+          <div class="body">
+            <div class="emblem" data-motif="quatrefoil"></div>
+            <div class="meta-row">Metacognition · 2026 <span class="badge cobalt">In development</span></div>
+            <h3>Thinking Profile</h3>
+            <p>A memory layer inside Strategy Atlas that helps you understand how you think. It's opt-in and you control it: switch it off and nothing is recorded.</p>
+            <ul class="qf-list">
+              <li>Recurring biases and where the emotional stakes sit</li>
+              <li>The lenses that changed your mind, and the ones you ignore</li>
+              <li>Your starting lean and confidence, captured at intake</li>
+              <li>A decision journal with calibration check-ins</li>
+            </ul>
+          </div>
+        </div></article>
+
+        <article class="chamfer" id="neuro-tracker" data-tags="self,performance"><div class="inner">
+          <div class="crest" data-motif="cresting"></div>
+          <div class="body">
+            <div class="emblem" data-motif="quatrefoil"></div>
+            <div class="meta-row">Self-knowledge · 2026 <span class="badge">Live</span></div>
+            <h3>Neurochemistry Profile Tracker</h3>
+            <p>A personal tracker for the motivational patterns behind focus, drive and recovery, so you can design your work around what actually energises you.</p>
+          </div>
+        </div></article>
+
+        <article class="chamfer" id="way-of-working" data-tags="performance"><div class="inner">
+          <div class="crest" data-motif="cresting"></div>
+          <div class="body">
+            <div class="emblem" data-motif="quatrefoil"></div>
+            <div class="meta-row">Performance · 2026 <span class="badge">Live</span></div>
+            <h3>Way of Working Card</h3>
+            <p>A one-page personal operating manual. Write down the standards, habits and preferences you work by, then share it with your team so collaboration starts on the right foot.</p>
+          </div>
+        </div></article>
+
+        <div class="empty hidden" style="grid-column:1/-1">Nothing under this filter yet.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="wrap">
+      <div class="panel diaper">
+        <div class="emblem" data-motif="rosette"></div>
+        <h2>Want to <em>try one?</em></h2>
+        <p>Most of these tools are in beta. If one would help your work, ask for access.</p>
+        <a class="btn" href="about.html#contact">Start a conversation <span class="arrow">↗</span></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+<script src="site.js"></script>
+</body>
+</html>
