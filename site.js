@@ -63,7 +63,7 @@
           <div>
             <h4>Studio</h4>
             <ul>
-              <li><a href="about.html#contact">Join the Strategy Atlas beta</a></li>
+              <li><a href="https://www.strategyatlas.ai" target="_blank" rel="noopener">Join the Strategy Atlas beta <span class="arrow">↗</span></a></li>
             </ul>
           </div>
         </div>
